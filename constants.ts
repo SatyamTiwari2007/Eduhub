@@ -1,0 +1,130 @@
+import { Branch, Note } from './types';
+
+export const MOCK_NOTES: Note[] = [
+  {
+    id: '1',
+    title: 'Advanced Data Structures',
+    subject: 'Data Structures',
+    branch: Branch.CSE,
+    semester: 3,
+    year: 2,
+    price: 149,
+    rating: 4.8,
+    author: 'Prof. A. Sharma',
+    description: 'Comprehensive notes covering Trees, Graphs, Heaps, and Hashing with detailed C++ examples.',
+    coverImage: 'https://placehold.co/600x400/0ea5e9/ffffff?text=Data+Structures+(C%2B%2B)',
+    chapters: ['Introduction to Trees', 'AVL Trees', 'Graph Algorithms', 'Hashing Techniques'],
+    pages: 120
+  },
+  {
+    id: '2',
+    title: 'Digital Logic Design',
+    subject: 'Digital Electronics',
+    branch: Branch.ECE,
+    semester: 3,
+    year: 2,
+    price: 129,
+    rating: 4.5,
+    author: 'Dr. R. Verma',
+    description: 'Master boolean algebra, K-Maps, and sequential circuits. Includes previous year question papers.',
+    coverImage: 'https://placehold.co/600x400/6366f1/ffffff?text=Digital+Logic',
+    chapters: ['Boolean Algebra', 'Combinational Circuits', 'Sequential Circuits', 'FSM'],
+    pages: 98
+  },
+  {
+    id: '3',
+    title: 'Thermodynamics Core',
+    subject: 'Thermodynamics',
+    branch: Branch.MECH,
+    semester: 4,
+    year: 2,
+    price: 159,
+    rating: 4.9,
+    author: 'Eng. K. Singh',
+    description: 'In-depth guide to laws of thermodynamics, entropy, and heat transfer mechanisms.',
+    coverImage: 'https://placehold.co/600x400/f59e0b/ffffff?text=Thermodynamics',
+    chapters: ['First Law', 'Second Law', 'Entropy', 'Power Cycles'],
+    pages: 145
+  },
+  {
+    id: '4',
+    title: 'Machine Learning Basics',
+    subject: 'Machine Learning',
+    branch: Branch.AIML,
+    semester: 5,
+    year: 3,
+    price: 199,
+    rating: 4.7,
+    author: 'Tech Hive Team',
+    description: 'Beginner friendly notes for Supervised and Unsupervised learning algorithms.',
+    coverImage: 'https://placehold.co/600x400/10b981/ffffff?text=Machine+Learning',
+    chapters: ['Regression', 'Classification', 'Clustering', 'Neural Networks'],
+    pages: 110
+  },
+  {
+    id: '5',
+    title: 'Structural Analysis I',
+    subject: 'Structural Analysis',
+    branch: Branch.CIVIL,
+    semester: 4,
+    year: 2,
+    price: 139,
+    rating: 4.6,
+    author: 'Civ. P. Das',
+    description: 'Analysis of determinate structures, trusses, and arches.',
+    coverImage: 'https://placehold.co/600x400/ef4444/ffffff?text=Structural+Analysis',
+    chapters: ['Truss Analysis', 'Deflection', 'Arches', 'Cables'],
+    pages: 130
+  },
+  {
+    id: '6',
+    title: 'Operating Systems',
+    subject: 'Operating Systems',
+    branch: Branch.CSE,
+    semester: 4,
+    year: 2,
+    price: 169,
+    rating: 4.8,
+    author: 'Prof. M. Gupta',
+    description: 'Complete OS concepts: Process Management, Memory Management, and File Systems.',
+    coverImage: 'https://placehold.co/600x400/0f172a/ffffff?text=Operating+Systems',
+    chapters: ['Processes & Threads', 'CPU Scheduling', 'Deadlocks', 'Virtual Memory'],
+    pages: 160
+  },
+  {
+    id: '7',
+    title: 'Signals and Systems',
+    subject: 'Signals',
+    branch: Branch.ECE,
+    semester: 4,
+    year: 2,
+    price: 145,
+    rating: 4.4,
+    author: 'Dr. S. Rao',
+    description: 'Understanding CT and DT signals, Fourier Transform, and Z-Transform.',
+    coverImage: 'https://placehold.co/600x400/8b5cf6/ffffff?text=Signals+%26+Systems',
+    chapters: ['Signal Classification', 'LTI Systems', 'Fourier Analysis', 'Z-Transform'],
+    pages: 115
+  },
+  {
+    id: '8',
+    title: 'Engineering Mathematics I',
+    subject: 'Mathematics',
+    branch: Branch.EEE,
+    semester: 1,
+    year: 1,
+    price: 99,
+    rating: 4.3,
+    author: 'Math Dept.',
+    description: 'Calculus, Matrices, and Differential Equations for first-year students.',
+    coverImage: 'https://placehold.co/600x400/ec4899/ffffff?text=Mathematics+I',
+    chapters: ['Matrices', 'Differential Calculus', 'Integral Calculus', 'Vector Algebra'],
+    pages: 200
+  }
+];
+
+export const TESTIMONIALS = [
+  { id: 1, name: "Rahul K.", role: "CSE Student", text: "These notes saved my semester! The summaries are perfect for last-minute revision." },
+  { id: 2, name: "Priya M.", role: "ECE Student", text: "High quality and very affordable. The AI tutor feature helped me understand complex topics." },
+  { id: 3, name: "Amit S.", role: "Mech Student", text: "Finally found a place with organized notes for Mechanical engineering. Highly recommended." }
+];
